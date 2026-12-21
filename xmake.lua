@@ -41,7 +41,6 @@ target('pythoncore')
     '_Py_HAVE_ZLIB')
   add_includedirs(
     'Include/internal',
-    'Include/internal/mimalloc',
     'Modules/_hacl',
     'Modules/_hacl/include')
   add_headerfiles(
